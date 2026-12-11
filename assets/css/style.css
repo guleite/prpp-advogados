@@ -255,13 +255,14 @@ h2{font-size:clamp(2.2rem,1.3rem + 3.5vw,4.5rem);line-height:1.06;letter-spacing
 .mapa svg[role=img]{width:100%;overflow:visible}
 .mapa figcaption{margin-top:10px;text-align:right;font-size:.9rem;color:var(--mut)}
 .mapa path{fill:none;stroke-linecap:round}
-.m-lago path{stroke:#31518f;stroke-width:1.4;opacity:.75}
+.m-lago path{stroke:#3d5d9c;stroke-width:1.4;opacity:.8}
+.mapa .m-agua{fill:#0f2452;stroke:none;opacity:.7}
+.m-rot text{font:italic 400 17px/1 var(--serif);fill:#7f8fb0;letter-spacing:.06em;stroke-width:0}
+.m-rot .m-rot--lago{font-size:21px;fill:#6f84b3}
 .m-asas path{stroke:#c9d1e0;stroke-width:1.8}
 .m-asas .sq{stroke:#5d7099;stroke-width:13;stroke-dasharray:15 10;stroke-linecap:butt;opacity:.34}
 .m-eixo path{stroke:#c9d1e0;stroke-width:1.5}
-.m-rotas path{stroke:#dfe4ee;stroke-width:1.4;stroke-dasharray:2 9}
 .m-pts circle{fill:#e8ebf1}
-.m-pts .pt--fora path{fill:#e8ebf1;stroke:none}
 .mapa text{font:500 19px/1 var(--sans);fill:#dbe1ec;paint-order:stroke;stroke:#040c24;stroke-width:6px;stroke-linejoin:round}
 .m-nos text{font:400 27px/1 var(--serif);fill:#fff}
 .onda{fill:none;stroke:#e8ebf1;stroke-width:1.2;animation:onda 3.6s linear infinite}
@@ -472,7 +473,7 @@ h2{font-size:clamp(2.2rem,1.3rem + 3.5vw,4.5rem);line-height:1.06;letter-spacing
   .mapa{margin-inline:calc(-1*var(--pad));overflow:hidden}
   .mapa svg[role=img]{width:128%;max-width:none;margin-left:-6%}
   .mapa text{font-size:23px}.m-nos text{font-size:32px}
-  .mapa figcaption{padding-right:var(--pad)}
+  .mapa figcaption{padding-inline:var(--pad)}
   .fita{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
   .fita::-webkit-scrollbar{display:none}
   .fita figure{scroll-snap-align:center}

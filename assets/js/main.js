@@ -262,15 +262,16 @@
     /* ---------- mapa ---------- */
     const riscos = $$('.m-eixo path, .m-asas path:not(.sq), .m-lago path');
     riscos.forEach(p => { const l = p.getTotalLength(); gsap.set(p, { strokeDasharray: l, strokeDashoffset: l }); });
-    gsap.set(['.m-asas .sq', '.m-rotas', '.m-pts .pt', '.m-nos'], { opacity: 0 });
+    gsap.set(['.m-agua', '.m-rot', '.m-asas .sq', '.m-pts .pt', '.m-nos'], { opacity: 0 });
     gsap.timeline({ scrollTrigger: { trigger: '.mapa', start: 'top 74%', once: true } })
       .to('.m-eixo path', { strokeDashoffset: 0, duration: 1.1, stagger: .12, ease: 'power2.inOut' })
       .to('.m-asas path:not(.sq)', { strokeDashoffset: 0, duration: 1.3, ease: 'power2.inOut' }, .3)
       .to('.m-asas .sq', { opacity: .34, duration: .9, stagger: .12 }, 1)
       .to('.m-lago path', { strokeDashoffset: 0, duration: 2, stagger: .14, ease: 'power1.inOut' }, .5)
+      .to('.m-agua', { opacity: .7, duration: 1.4 }, 1.4)
+      .to('.m-rot', { opacity: 1, duration: .8 }, 1.8)
       .to('.m-nos', { opacity: 1, duration: .6 }, 1.2)
-      .to('.m-pts .pt', { opacity: 1, duration: .5, stagger: .1 }, 1.5)
-      .to('.m-rotas', { opacity: 1, duration: 1 }, 2);
+      .to('.m-pts .pt', { opacity: 1, duration: .5, stagger: .1 }, 1.5);
 
     /* ---------- fita ---------- */
     mm.add('(min-width:900px)', () => {
